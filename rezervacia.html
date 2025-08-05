@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+  <meta charset="UTF-8">
+  <title>Rezervácia - Gabrielita salon</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Rezervácia</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">O mne</a></li>
+        <li><a href="cesta.html">Moja cesta</a></li>
+        <li><a href="sluzby.html">Služby a cenník</a></li>
+        <li><a href="kontakt.html">Kontakt</a></li>
+        <li><a href="rezervacia.html">Rezervácia</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section>
+    <h2>Rezervujte si masáž</h2>
+    <form>
+      <label for="name">Meno:</label><br>
+      <input type="text" id="name" name="name" required><br><br>
+
+      <label for="email">E-mail:</label><br>
+      <input type="email" id="email" name="email" required><br><br>
+
+      <label for="date">Dátum:</label><br>
+      <input type="date" id="date" name="date" required><br><br>
+
+      <label for="time">Čas:</label><br>
+      <input type="time" id="time" name="time" required><br><br>
+
+      <label for="service">Typ masáže:</label><br>
+      <select id="service" name="service">
+        <option value="klasicka">Klasická masáž</option>
+        <option value="aromaterapia">Aromaterapia</option>
+        <option value="reflexna">Reflexná masáž</option>
+      </select><br><br>
+
+      <input type="submit" value="Odoslať">
+    </form>
+  </section>
+</body>
+</html>
